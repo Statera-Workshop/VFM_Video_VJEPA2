@@ -1,0 +1,31 @@
+{
+  "model": "vid_vjepa2",
+  "group": "VFM",
+  "stage": "S-infer",
+  "metric": "clip_recall1_MovingFL36",
+  "value": 0.5899999737739563,
+  "baseline": 0.005,
+  "criteria": {
+    "metric_min": 0.1
+  },
+  "status": "ok",
+  "reason": "",
+  "start": "2026-12-17 12:01:01",
+  "extra": {
+    "item": "V_JEPA2",
+    "hf": "facebook/vjepa2-vitl-fpc64-256",
+    "transformers": "4.57.6",
+    "feat_dim": 1024,
+    "finite": true,
+    "sequences": 200,
+    "pixel_recall1": 0.04,
+    "sec_per_clip": 0.0306,
+    "peak_vram_gb": 0.84,
+    "gpu": "NVIDIA GeForce RTX 4070 Laptop GPU"
+  },
+  "first10_loss": null,
+  "last10_loss": null,
+  "steps": 0,
+  "gpu_h": 0.005,
+  "end": "2026-12-17 12:01:19"
+}
